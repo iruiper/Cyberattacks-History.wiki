@@ -1,5 +1,7 @@
 # Cyberattacks-History
-Este proyecto, pretende recopilar datos históricos de ciberataques, con el objetivo de crear una base de datos estructurada. De esta forma, esta base de datos, servirá para poder aplicar modelos predictivos que ayuden a los equipos de seguridad de una empresa.
+Este proyecto, pretende recopilar datos históricos de ciberataques, con el objetivo de crear una base de datos estructurada. De esta forma, esta base de datos, servirá para poder aplicar modelos predictivos que ayuden a los equipos de seguridad de una empresa. 
+
+El proyecto se enmarca dentro de las prácticas de la asignatura "Tipología y ciclo de vida de los datos", del Máster Universitario en Ciencia de Datos, impartido por la Universitat Oberta de Catalunya.
 
 Para la obtención de los datos, se ha desarrollado un rasgado web de la página https://www.hackmageddon.com/. A continuación, se detallan los autores del proyecto y su contenido.
 
@@ -50,7 +52,7 @@ Carpeta que contiene los drivers de Chrome y FireFox necesarios para poder ejecu
 ## Data
 Carpeta utilizada para almacenar la información extraída por el programa al finalizar el scraping. Los datos obtenidos, son almacenados en formato csv.
 
-### 00_raw_
+### 00_raw
 Carpeta destinada a almacenar los datos crudos extraídos del proceso de web scrapping. Estos datos no han sido procesados, limpiados o manipulados. Adicionalmente, al tener 3 fuentes de datos distintas (Timeline, Master Table 2017 y Master Table 2018), los archivos almacenados se dividen en:
 
 * scrapping YYYY-mm-dd HH.MM.SS.csv: contiene la información extraída del Timeline.
@@ -77,7 +79,7 @@ Finalmente, los datos extraídos contienen los siguientes campos
 * TAGS: Conjunto de etiquetas asignadas a un ciberataque que describen características de este.
 
 ### 01_clean 
-Carpeta destinada a almacenar los datos procesados y limpos procedentes de 00_raw. Durante la realización de esta practica, no se ha empleado esta carpeta.
+Carpeta destinada a almacenar los datos procesados y limpios procedentes de 00_raw. Durante la realización de esta practica, no se ha empleado esta carpeta. Se utilizará en la segunda práctica de la asignatura, para las labores de limpieza y acondicionamiento de datos.
 
 ## PDF
 Carpeta que contiene el documento con el desarrollo de las explicaciones teóricas requeridas en la práctica.
