@@ -50,34 +50,37 @@ Carpeta que contiene los drivers de Chrome y FireFox necesarios para poder ejecu
 ## Data
 Carpeta utilizada para almacenar la información extraída por el programa al finalizar el scraping. Los datos obtenidos, son almacenados en formato csv.
 
-00_raw_: Carpeta destinada a almacenar los datos crudos extraídos del proceso de web scrapping. Estos datos no han sido procesados, limpiados o manipulados. Adicionalmente, al tener 3 fuentes de datos distintas (Timeline, Master Table 2017 y Master Table 2018), los archivos almacenados se dividen en:
+### 00_raw_
+Carpeta destinada a almacenar los datos crudos extraídos del proceso de web scrapping. Estos datos no han sido procesados, limpiados o manipulados. Adicionalmente, al tener 3 fuentes de datos distintas (Timeline, Master Table 2017 y Master Table 2018), los archivos almacenados se dividen en:
 
-scrapping YYYY-mm-dd HH.MM.SS.csv: contiene la información extraída del Timeline.
+* scrapping YYYY-mm-dd HH.MM.SS.csv: contiene la información extraída del Timeline.
 
-Master Data 2018 YYYY-mm-dd HH.MM.SS.csv o 2018 Master Table.csv: contiene la información extraída de Master Data 2018.
+* Master Data 2018 YYYY-mm-dd HH.MM.SS.csv o 2018 Master Table.csv: contiene la información extraída de Master Data 2018.
 
-Master Data 2017 YYYY-mm-dd HH.MM.SS.csv o 2017 Master Table Sheet1.csv: contiene la información extraída de Master data 2017.
+* Master Data 2017 YYYY-mm-dd HH.MM.SS.csv o 2017 Master Table Sheet1.csv: contiene la información extraída de Master data 2017.
 
 Finalmente, los datos extraídos contienen los siguientes campos
 
-ID: Identificador de registros de cada campo. No aplica para Master Table 2018.
-DATE: Fecha en la que se ha realizado el ataque.
-AUTHOR: Autor que ha realizado el ataque cibernético.
-TARGET: Empresa o entidad receptora del ataque cibernético.
-DESCRIPTION: Texto descriptivo de lo sucedido en el ataque.
-ATTACK: Ataque realizado.
-TARGET_CLASS: Clasificación de las empresas o entidades receptoras del ataque cibernético.
-ATTACK_CLASS: Clasificación del ataque cibernético según un conjunto de tipologías acotadas.
-COUNTRY: País receptor del ataque cibernético.
-LINK: URL con información adicional de lo ocurrido y del impacto del ataque.
-AUTHOR_REPORT: Nombre del autor que ha publicado el report en el Timeline. No aplica para Master Table 2018 y 2017.
-DATE_REPORT: Fecha de publicación del report en el Timeline. No aplica para Master Table 2018 y 2017.
-VIEWS: Número de visualizaciones del report en el Timeline. No aplica para Master Table 2018 y 2017.
-TAGS: Conjunto de etiquetas asignadas a un ciberataque que describen características de este.
-01_clean: Carpeta destinada a almacenar los datos procesados y limpos procedentes de 00_raw. Durante la realización de esta practica, no se ha empleado esta carpeta.
+* ID: Identificador de registros de cada campo. No aplica para Master Table 2018.
+* DATE: Fecha en la que se ha realizado el ataque.
+* AUTHOR: Autor que ha realizado el ataque cibernético.
+* TARGET: Empresa o entidad receptora del ataque cibernético.
+* DESCRIPTION: Texto descriptivo de lo sucedido en el ataque.
+* ATTACK: Ataque realizado.
+* TARGET_CLASS: Clasificación de las empresas o entidades receptoras del ataque cibernético.
+* ATTACK_CLASS: Clasificación del ataque cibernético según un conjunto de tipologías acotadas.
+* COUNTRY: País receptor del ataque cibernético.
+* LINK: URL con información adicional de lo ocurrido y del impacto del ataque.
+* AUTHOR_REPORT: Nombre del autor que ha publicado el report en el Timeline. No aplica para Master Table 2018 y 2017.
+* DATE_REPORT: Fecha de publicación del report en el Timeline. No aplica para Master Table 2018 y 2017.
+* VIEWS: Número de visualizaciones del report en el Timeline. No aplica para Master Table 2018 y 2017.
+* TAGS: Conjunto de etiquetas asignadas a un ciberataque que describen características de este.
+
+### 01_clean 
+Carpeta destinada a almacenar los datos procesados y limpos procedentes de 00_raw. Durante la realización de esta practica, no se ha empleado esta carpeta.
 
 ## PDF
-Carpeta que contiene el documento de la práctica.
+Carpeta que contiene el documento con el desarrollo de las explicaciones teóricas requeridas en la práctica.
 
 ## Referencias
 [1] https://www.hackmageddon.com/category/security/cyber-attacks-timeline/
