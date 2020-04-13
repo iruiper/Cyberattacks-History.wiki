@@ -29,7 +29,7 @@ Contiene el código del proyecto con el que se realiza el scrapping de la págin
 **constants.py**: Script que contiene las constantes utilizadas por el programa.
 
 ## Logging
-Carpeta utilizada para almacenar los distintos logs generados durante el proceso de scrapping. Para poder identidicar el archivo con el momento en el que se inicia el proceso de rasgado web, se ha definido la siguiente nomenclatura: scrapping dd-mm-YYYY HH.MM.SS.csv.
+Carpeta utilizada para almacenar los distintos logs generados durante el proceso de scrapping. Para poder identificar el archivo con el momento en el que se inicia el proceso de rasgado web, se ha definido la siguiente nomenclatura: scrapping dd-mm-YYYY HH.MM.SS.csv.
 
 Cada uno de estos archivos, contiene la siguiente información:
 
