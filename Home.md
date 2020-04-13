@@ -40,11 +40,12 @@ Cada uno de estos archivos, contiene la siguiente información:
 * Scrapping Time: Tiempo transcurrido entre que se ha realizado la petición y se ha extraído toda la información requerida.
 * Request Time: Tiempo transcurrido en realizar la petición HTTP.
 * Info: Información adicional del proceso. Si el status es KO, este campo contiene el error.
-Drivers
-* Carpeta que contiene los drivers de Chrome y FireFox necesarios para poder ejecutar selenium. Estos drivers son compatibles con las versiones:
 
-  * CHROME: Versión 81 de Google Chrome. Driver utilizado: ChromeDriver 81.0.4044.69 [4]
-  * FIREFOX: Versión > 60 de FireFox. Driver utilizado: GeckoDriver v.0.26 [5]
+## Drivers
+Carpeta que contiene los drivers de Chrome y FireFox necesarios para poder ejecutar selenium. Estos drivers son compatibles con las versiones:
+
+* CHROME: Versión 81 de Google Chrome. Driver utilizado: ChromeDriver 81.0.4044.69 [4]
+* FIREFOX: Versión > 60 de FireFox. Driver utilizado: GeckoDriver v.0.26 [5]
 
 ## Data
 Carpeta utilizada para almacenar la información extraída por el programa al finalizar el scraping. Los datos obtenidos, son almacenados en formato csv.
