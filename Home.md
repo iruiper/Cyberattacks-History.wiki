@@ -16,7 +16,7 @@ Para mantener un cierto orden, la estructura específica de cada práctica se de
 
 
 
-==================================================================================
+==================================================================
 # Cyberattacks-History. PRA1
 Este proyecto, pretende recopilar datos históricos de ciberataques, con el objetivo de crear una base de datos estructurada. De esta forma, esta base de datos, servirá para poder aplicar modelos predictivos que ayuden a los equipos de seguridad de una empresa.  
 
@@ -110,7 +110,7 @@ La carpeta "PRA1" contiene el documento explicativo de la práctica.
 
 
 
-==================================================================================
+==================================================================
 # Cyberattacks-History. PRA2
 Partiendo de la motivación expuesta en la primera parte de la práctica, a continuación describimos la estructura de carpetas y de ficheros que permiten hacer seguimiento del trabajo de tratamiento y análisis hemos abordado en la segunda parte de la práctica. Tal y como referimos en README.md, esta segunda parte del proyecto trata de resolver los problemas de calidad de datos (valores ausentes, extremos, errores en la generación de ficheros, etc.) que tenían los ficheros en bruto, así como las agregaciones y procesamiento necesarios para disponer de ficheros útiles para el análisis.
 
